@@ -1,214 +1,213 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>曾詩淇履歷模板 - AU114054024</title>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #f6f8fb;
-      --card: #ffffff;
-      --text: #111827;
-      --muted: #6b7280;
-      --accent: #4f46e5;
-      --line: #e5e7eb;
-    }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>曾詩淇履歷模板 - AU114054024</title>
 
-    * { box-sizing: border-box; }
-    html, body { height: 100%; }
-    body {
-      margin: 0;
-      font-family: 'Noto Sans TC', system-ui, -apple-system, "Segoe UI", Roboto;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
 
-    /* 履歷主要容器 */
-    .resume {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 28px 28px 40px;
-      background: var(--card);
-      border-radius: 8px;
-      box-shadow: 0 2px 16px rgba(0,0,0,.05);
-    }
+<style>
 
-    header.top {
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--line);
-    }
-    .name {
-      font-size: 28px;
-      font-weight: 700;
-      letter-spacing: .4px;
-    }
-    .title {
-      font-size: 16px;
-      color: #374151;
-      margin-top: 4px;
-    }
+:root {
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #4f46e5;
+  --line: #e5e7eb;
+}
 
-    .contact {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 8px;
-    }
-    .tag {
-      display: inline-block;
-      padding: 6px 10px;
-      border-radius: 999px;
-      background: #f1f5f9;
-      color: #374151;
-      font-size: 12px;
-    }
+*{box-sizing:border-box;}
 
-    main.content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      padding-top: 16px;
-    }
+body{
+  margin:0;
+  font-family:'Noto Sans TC',system-ui;
+  background:var(--bg);
+  color:var(--text);
+}
 
-    .section {
-      min-width: 0;
-    }
-    .section h2 {
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: .5px;
-      color: #374151;
-      margin: 0 0 8px;
-    }
-    .entry {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .entry li {
-      padding: 6px 0;
-      border-bottom: 1px solid #eee;
-    }
-    .entry li:last-child {
-      border-bottom: none;
-    }
-    .entry .item-title {
-      font-weight: 600;
-    }
+.resume{
+  max-width:900px;
+  margin:40px auto;
+  padding:28px;
+  background:white;
+  border-radius:8px;
+  box-shadow:0 2px 16px rgba(0,0,0,.05);
+}
 
-    .skills-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 0;
-      margin: 0;
-      list-style: none;
-    }
-    .badge {
-      background: #eef2ff;
-      color: #3730a3;
-      padding: 6px 10px;
-      border-radius: 999px;
-      font-size: 12px;
-    }
+/* 頭部排版 */
 
-    /* 列印按鈕（可固定在右下角） */
-    .print-btn {
-      position: fixed;
-      right: 20px;
-      bottom: 20px;
-      background: var(--accent);
-      color: #fff;
-      border: none;
-      padding: 12px 16px;
-      border-radius: 8px;
-      font-weight: 600;
-      cursor: pointer;
-      box-shadow: 0 4px 12px rgba(0,0,0,.08);
-    }
+header.top{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  padding-bottom:15px;
+  border-bottom:1px solid var(--line);
+}
 
-    @media (max-width: 900px) {
-      .resume { padding: 20px; }
-      main.content { grid-template-columns: 1fr; }
-    }
-  </style>
+/* 個人照片 */
+
+.profile-photo{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.name{
+  font-size:28px;
+  font-weight:700;
+}
+
+.title{
+  font-size:16px;
+  color:#374151;
+}
+
+.contact{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:6px;
+}
+
+.tag{
+  padding:6px 10px;
+  border-radius:999px;
+  background:#f1f5f9;
+  font-size:12px;
+}
+
+main.content{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  padding-top:16px;
+}
+
+.section h2{
+  font-size:13px;
+  text-transform:uppercase;
+  margin-bottom:8px;
+}
+
+.entry{
+  list-style:none;
+  padding:0;
+}
+
+.entry li{
+  padding:6px 0;
+  border-bottom:1px solid #eee;
+}
+
+.entry li:last-child{
+  border-bottom:none;
+}
+
+.skills-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  list-style:none;
+  padding:0;
+}
+
+.badge{
+  background:#eef2ff;
+  color:#3730a3;
+  padding:6px 10px;
+  border-radius:999px;
+  font-size:12px;
+}
+
+.print-btn{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:12px 16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+@media (max-width:900px){
+  main.content{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
 </head>
+
 <body>
-  <div class="resume" id="resume">
-    <header class="top" aria-label="個人資訊">
-      <div class="name" aria-label="姓名">姓名：曾詩淇</div>
-      <div class="title" aria-label="求職目標">求職目標：＿＿＿＿＿＿</div>
-      <div class="contact" aria-label="聯絡資訊">
-        <span class="tag">學號: AU114054024</span>
-        <span class="tag">電話：＿＿＿＿＿＿</span>
-        <span class="tag">Email：shih950911@gmail.com</span>
-        <span class="tag">LinkedIn：＿＿＿＿＿＿</span>
-      </div>
-    </header>
 
-    <main class="content" aria-label="履歷內容">
-      <!-- 教育背景 -->
-      <section class="section" aria-labelledby="education-title">
-        <h2 id="education-title">教育背景</h2>
-        <ul class="entry" id="education-list">
-          <li>
-            <span class="item-title">學位/科系</span>：學士 — 亞洲大學，202X-YY 至 202Y-Z
-          </li>
-          <li>
-            <span class="item-title">值得一提的課程</span>：資料庫、前端開發、軟體工程方法論
-          </li>
-        </ul>
-      </section>
+<div class="resume">
 
-      <!-- 工作經驗 -->
-      <section class="section" aria-labelledby="experience-title">
-        <h2 id="experience-title">工作經驗</h2>
-        <ul class="entry" id="experience-list">
-          <li>
-            <span class="item-title">軟體開發實習生</span> — 某科技公司，202X-06 至 202X-08
-            <div>描述職責與成就，例如：前端元件開發、介面優化、跨團隊協作等。</div>
-          </li>
-          <li>
-            <span class="item-title">前端助理（校園專案）</span> — 校內專案，202X-01 至 202X-05
-            <div>描述專案內容與個人成果，例如：提高使用者互動性、重構程式碼等。</div>
-          </li>
-        </ul>
-      </section>
-    </main>
+<header class="top">
 
-    <!-- 專案與技能區塊 -->
-    <section class="section" aria-labelledby="projects-title" style="margin-top: 12px;">
-      <h2 id="projects-title" style="margin:0 0 6px 0;">專案</h2>
-      <ul class="entry" id="projects-list">
-        <li>
-          <span class="item-title">專案名稱：個人履歷製作網頁</span> — 技術堆疊: HTML, CSS, JavaScript
-        </li>
-        <li>
-          <span class="item-title">專案名稱：待辦清單應用</span> — 技術堆疊: HTML, CSS, JavaScript
-        </li>
-      </ul>
-    </section>
+<img src="image/photo.jpg" alt="個人照片" class="profile-photo">
 
-    <section class="section" aria-labelledby="skills-title" style="margin-top: 12px;">
-      <h2 id="skills-title" style="margin:0 0 6px 0;">技能</h2>
-      <ul class="skills-list" id="skills-list">
-        <li class="badge">HTML</li>
-        <li class="badge">CSS</li>
-        <li class="badge">JavaScript</li>
-        <li class="badge">Git</li>
-        <li class="badge">中文寫作與溝通</li>
-      </ul>
-    </section>
-  </div>
+<div>
+<div class="name">姓名：曾詩淇</div>
+<div class="title">求職目標：＿＿＿＿＿＿</div>
 
-  <button class="print-btn" onclick="window.print()">列 印 履 歷</button>
+<div class="contact">
+<span class="tag">學號: AU114054024</span>
+<span class="tag">電話：＿＿＿＿＿＿</span>
+<span class="tag">Email：shih950911@gmail.com</span>
+<span class="tag">LinkedIn：＿＿＿＿＿＿</span>
+</div>
 
-  <script>
-    // 這裡可以放入資料初始化的邏輯，若你提供實際資料可以自動填充。
-    // 例如：
-    // document.querySelector('.name').textContent = '姓名：你的名字';
-  </script>
+</div>
+
+</header>
+
+<main class="content">
+
+<section class="section">
+<h2>教育背景</h2>
+<ul class="entry">
+<li>學士 — 亞洲大學</li>
+<li>課程：資料庫、前端開發、軟體工程</li>
+</ul>
+</section>
+
+<section class="section">
+<h2>工作經驗</h2>
+<ul class="entry">
+<li>軟體開發實習生 — 某科技公司</li>
+<li>前端助理 — 校園專案</li>
+</ul>
+</section>
+
+</main>
+
+<section class="section" style="margin-top:12px;">
+<h2>專案</h2>
+<ul class="entry">
+<li>個人履歷網站 — HTML / CSS / JavaScript</li>
+<li>待辦清單 App — HTML / CSS / JavaScript</li>
+</ul>
+</section>
+
+<section class="section" style="margin-top:12px;">
+<h2>技能</h2>
+<ul class="skills-list">
+<li class="badge">HTML</li>
+<li class="badge">CSS</li>
+<li class="badge">JavaScript</li>
+<li class="badge">Git</li>
+<li class="badge">溝通能力</li>
+</ul>
+</section>
+
+</div>
+
+<button class="print-btn" onclick="window.print()">列 印 履 歷</button>
+
 </body>
 </html>
