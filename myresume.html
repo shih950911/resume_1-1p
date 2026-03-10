@@ -1,143 +1,155 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>曾詩淇履歷模板 - AU114054024</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>曾詩淇履歷 - AU114054024</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
 
 <style>
 
-:root {
-  --bg: #f6f8fb;
-  --card: #ffffff;
-  --text: #111827;
-  --muted: #6b7280;
-  --accent: #4f46e5;
-  --line: #e5e7eb;
+:root{
+--bg:#f6f8fb;
+--card:#ffffff;
+--text:#111827;
+--accent:#4f46e5;
+--line:#e5e7eb;
 }
 
-*{box-sizing:border-box;}
+*{
+box-sizing:border-box;
+}
 
 body{
-  margin:0;
-  font-family:'Noto Sans TC',system-ui;
-  background:var(--bg);
-  color:var(--text);
+margin:0;
+font-family:'Noto Sans TC',sans-serif;
+background:var(--bg);
+color:var(--text);
 }
 
 .resume{
-  max-width:900px;
-  margin:40px auto;
-  padding:28px;
-  background:white;
-  border-radius:8px;
-  box-shadow:0 2px 16px rgba(0,0,0,.05);
+max-width:900px;
+margin:40px auto;
+padding:30px;
+background:var(--card);
+border-radius:10px;
+box-shadow:0 4px 20px rgba(0,0,0,.05);
 }
 
-/* 頭部排版 */
+/* 頭部 */
 
-header.top{
-  display:flex;
-  align-items:center;
-  gap:20px;
-  padding-bottom:15px;
-  border-bottom:1px solid var(--line);
+header{
+display:flex;
+align-items:center;
+gap:25px;
+padding-bottom:20px;
+border-bottom:1px solid var(--line);
 }
 
-/* 個人照片 */
+/* 照片 */
 
 .profile-photo{
-  width:120px;
-  height:120px;
-  border-radius:50%;
-  object-fit:cover;
+width:130px;
+height:130px;
+border-radius:50%;
+object-fit:cover;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
 }
 
 .name{
-  font-size:28px;
-  font-weight:700;
+font-size:28px;
+font-weight:700;
 }
 
 .title{
-  font-size:16px;
-  color:#374151;
+color:#374151;
+margin-top:5px;
 }
 
 .contact{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:6px;
+margin-top:10px;
+display:flex;
+flex-wrap:wrap;
+gap:8px;
 }
 
 .tag{
-  padding:6px 10px;
-  border-radius:999px;
-  background:#f1f5f9;
-  font-size:12px;
+background:#f1f5f9;
+padding:6px 10px;
+border-radius:20px;
+font-size:12px;
 }
 
-main.content{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-  padding-top:16px;
+/* 內容 */
+
+main{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px;
+margin-top:20px;
 }
 
 .section h2{
-  font-size:13px;
-  text-transform:uppercase;
-  margin-bottom:8px;
+font-size:14px;
+letter-spacing:1px;
+margin-bottom:8px;
 }
 
 .entry{
-  list-style:none;
-  padding:0;
+list-style:none;
+padding:0;
 }
 
 .entry li{
-  padding:6px 0;
-  border-bottom:1px solid #eee;
+padding:6px 0;
+border-bottom:1px solid #eee;
 }
 
 .entry li:last-child{
-  border-bottom:none;
+border-bottom:none;
 }
 
-.skills-list{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  list-style:none;
-  padding:0;
+/* 技能 */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:8px;
 }
 
 .badge{
-  background:#eef2ff;
-  color:#3730a3;
-  padding:6px 10px;
-  border-radius:999px;
-  font-size:12px;
+background:#eef2ff;
+color:#3730a3;
+padding:6px 10px;
+border-radius:20px;
+font-size:12px;
 }
+
+/* 列印按鈕 */
 
 .print-btn{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  background:var(--accent);
-  color:white;
-  border:none;
-  padding:12px 16px;
-  border-radius:8px;
-  cursor:pointer;
+position:fixed;
+right:20px;
+bottom:20px;
+background:var(--accent);
+color:white;
+border:none;
+padding:12px 16px;
+border-radius:8px;
+cursor:pointer;
 }
 
-@media (max-width:900px){
-  main.content{
-    grid-template-columns:1fr;
-  }
+/* 手機 */
+
+@media(max-width:900px){
+main{
+grid-template-columns:1fr;
+}
+header{
+flex-direction:column;
+text-align:center;
+}
 }
 
 </style>
@@ -147,16 +159,18 @@ main.content{
 
 <div class="resume">
 
-<header class="top">
+<header>
 
 <img src="image/photo.jpg" alt="個人照片" class="profile-photo">
 
 <div>
-<div class="name">姓名：曾詩淇</div>
-<div class="title">求職目標：＿＿＿＿＿＿</div>
+
+<div class="name">曾詩淇</div>
+
+<div class="title">求職目標：前端網頁開發</div>
 
 <div class="contact">
-<span class="tag">學號: AU114054024</span>
+<span class="tag">學號：AU114054024</span>
 <span class="tag">電話：＿＿＿＿＿＿</span>
 <span class="tag">Email：shih950911@gmail.com</span>
 <span class="tag">LinkedIn：＿＿＿＿＿＿</span>
@@ -166,13 +180,13 @@ main.content{
 
 </header>
 
-<main class="content">
+<main>
 
 <section class="section">
 <h2>教育背景</h2>
 <ul class="entry">
-<li>學士 — 亞洲大學</li>
-<li>課程：資料庫、前端開發、軟體工程</li>
+<li>亞洲大學 — 學士</li>
+<li>主要課程：資料庫、前端開發、軟體工程</li>
 </ul>
 </section>
 
@@ -186,28 +200,30 @@ main.content{
 
 </main>
 
-<section class="section" style="margin-top:12px;">
+<section class="section" style="margin-top:20px">
 <h2>專案</h2>
 <ul class="entry">
 <li>個人履歷網站 — HTML / CSS / JavaScript</li>
-<li>待辦清單 App — HTML / CSS / JavaScript</li>
+<li>待辦清單應用 — HTML / CSS / JavaScript</li>
 </ul>
 </section>
 
-<section class="section" style="margin-top:12px;">
+<section class="section" style="margin-top:20px">
 <h2>技能</h2>
-<ul class="skills-list">
-<li class="badge">HTML</li>
-<li class="badge">CSS</li>
-<li class="badge">JavaScript</li>
-<li class="badge">Git</li>
-<li class="badge">溝通能力</li>
-</ul>
+
+<div class="skills">
+<span class="badge">HTML</span>
+<span class="badge">CSS</span>
+<span class="badge">JavaScript</span>
+<span class="badge">Git</span>
+<span class="badge">溝通能力</span>
+</div>
+
 </section>
 
 </div>
 
-<button class="print-btn" onclick="window.print()">列 印 履 歷</button>
+<button class="print-btn" onclick="window.print()">列印履歷</button>
 
 </body>
 </html>
